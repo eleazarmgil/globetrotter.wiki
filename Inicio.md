@@ -1,8 +1,8 @@
-# ✈️ Globetrotter: Sistema de Reserva Multi-Paso
+# Globetrotter: Formulario de reserva de vuelos
 
 Este sistema implementa un flujo de reserva completo en 4 pasos, manejando la lógica de estado, la validación y el cálculo de costos en un entorno React/Next.js.
 
-## 🏛️ Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 El proyecto sigue una arquitectura modular basada en el patrón **Container/Presenter** y **Custom Hooks** para la gestión de estados:
 
